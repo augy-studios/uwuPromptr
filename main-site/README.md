@@ -189,7 +189,7 @@ Privacy panel are content, so they are plain. The graphics setting (High or
 Low) is in the prompter's settings and the remote's theme window. Low, reduced
 transparency and forced colours keep the frosted glass.
 
-`css/liquid-glass.css` and `js/glass-page.js` are copied unchanged from
+`css/liquid-glass.css`, `js/glass-page.js` and `js/glass-blobs.js` are copied unchanged from
 [the spec](../docs/liquid-glass-spec.md), and `js/glass.js` lists what is glass.
 
 ## Deploying
