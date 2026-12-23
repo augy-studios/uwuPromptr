@@ -66,7 +66,7 @@
 // VERSION is a plain integer, counting up by one. Not a semantic version:
 // nothing reads it as one, and it exists only so the browser sees this file
 // differ byte for byte.
-const VERSION = 35;
+const VERSION = 36;
 
 const SHELL = `uwuPromptr-shell-${VERSION}`;
 const FONTS = "uwuPromptr-fonts";
@@ -128,6 +128,7 @@ const PRECACHE = [
   // Styles.
   "/css/theme.css",
   "/css/app.css",
+  "/css/liquid-glass.css",
 
   // Every module. A precached page whose module is missing is a page that
   // renders its markup and then does nothing, which is worse than not caching
@@ -135,6 +136,8 @@ const PRECACHE = [
   "/js/app.js",
   "/js/remote-page.js",
   "/js/theme.js",
+  "/js/glass.js",
+  "/js/glass-page.js",
   "/js/icons.js",
   "/js/ui.js",
   "/js/storage.js",

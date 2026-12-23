@@ -23,6 +23,9 @@ It follows the feature set of [promptr.tv](https://promptr.tv)
 ([source](https://github.com/manifestinteractive/teleprompter)), with finer
 control over speed and font size and a remote that needs no server of ours.
 
+The website's trays, bars and windows are liquid glass, with a High or Low graphics setting
+([main-site/README.md](main-site/README.md#liquid-glass)).
+
 ## Repository layout
 
 ```text

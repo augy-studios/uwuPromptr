@@ -237,3 +237,11 @@ body.legal * {
     font-size: 12px;
   }
 }
+
+/* Content, so a plain surface and not glass (docs/liquid-glass-spec.md). */
+.glass.legal-page {
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}

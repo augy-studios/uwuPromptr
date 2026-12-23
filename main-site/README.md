@@ -52,6 +52,9 @@ the [root README](../README.md).
 ```text
 css/theme.css       the uwuapps theme system, per uwuapps-theme.md
 css/app.css         prompter layout, the update bar, and the remote page
+css/liquid-glass.css  liquid glass, per liquid-glass-spec.md
+js/glass-page.js    starts the glass and keeps the graphics setting
+js/glass.js         what on this site is glass
 js/theme.js         7 brand colours, light/dark/time-based mode
 js/icons.js         inline SVG icons, hydrated from data-icon
 js/ui.js            modals, icon hydration, toasts
@@ -175,6 +178,19 @@ editing a file**: bump `VERSION` to see it, per the check below.
 
 To get out of a wedged state, in devtools: Application, Service Workers,
 Unregister, then Application, Storage, Clear site data, then reload.
+
+## Liquid glass
+
+The trays and their bars, the toast, the update and screenshot bars, the
+windows and the remote's editing notice are liquid glass: they bend the page
+behind them at a rounded edge and are lit from above. Browsers that cannot bend
+a page keep frosted glass with the same lit edges. The remote's panels and the
+Privacy panel are content, so they are plain. The graphics setting (High or
+Low) is in the prompter's settings and the remote's theme window. Low, reduced
+transparency and forced colours keep the frosted glass.
+
+`css/liquid-glass.css` and `js/glass-page.js` are copied unchanged from
+[the spec](../docs/liquid-glass-spec.md), and `js/glass.js` lists what is glass.
 
 ## Deploying
 

@@ -1412,3 +1412,50 @@ body.touring { overflow: hidden; }
 /* The top and bottom tabs step aside while the editor covers the stage: on a phone the top one
    sits on the editor's Cancel. */
 body:has(#editor:not(.hidden)) .htab { opacity: 0; pointer-events: none; }
+
+/* ---- liquid glass (docs/liquid-glass-spec.md, js/glass.js) ---- */
+
+/* Content, so plain. */
+.remote-page .glass {
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Tints that carry their own text colour. */
+.liquid-glass .glass-btn[data-lens]:hover { --lens-tint: color-mix(in srgb, var(--bg) 82%, transparent); }
+.liquid-glass .glass-btn[aria-pressed="true"][data-lens] { --lens-tint: color-mix(in srgb, var(--ink) 88%, transparent); }
+.liquid-glass .toast[data-lens] { --lens-tint: color-mix(in srgb, var(--brand) 88%, transparent); }
+.liquid-glass .modal .modal-section-label:not(.section-head),
+.liquid-glass .modal .mode-note { color: var(--muted-strong); }
+.liquid-glass .modal .modal-head h2 { color: color-mix(in srgb, var(--brand-ink) 75%, var(--ink)); }
+
+/* The tray keeps its unroll, along with the press flex. */
+.liquid-glass .tray .tray-buttons > [data-lens] {
+  transition:
+    opacity calc(var(--tray-time) * 0.8) ease,
+    translate var(--tray-time) var(--tray-ease),
+    scale 0.35s cubic-bezier(0.3, 1.9, 0.5, 1),
+    background-color 0.2s ease,
+    color 0.15s ease,
+    transform 0.15s ease;
+  transition-delay: calc(var(--i, 0) * 18ms), calc(var(--i, 0) * 18ms), 0s, 0s, 0s, 0s;
+}
+.liquid-glass.side-collapsed .tray .tray-buttons > [data-lens] { transition-delay: 0s; }
+
+/* Dimming only, so the windows' glass can see the page. */
+.liquid-glass .modal-backdrop,
+.liquid-glass .editing-lock {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.liquid-glass .modal-backdrop,
+.liquid-glass .editing-lock { transition: background-color 0.2s ease, visibility 0s linear 0s; }
+.liquid-glass .modal-backdrop.hidden,
+.liquid-glass .editing-lock.hidden {
+  opacity: 1;
+  background-color: transparent;
+  transition: background-color 0.18s ease, visibility 0s linear 0.18s;
+}
+.liquid-glass .editing-lock.hidden .editing-lock-card { opacity: 0; }
